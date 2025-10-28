@@ -14,6 +14,6 @@ app.use("/api/users", userRouter);
 app.use("/api/blogs", blogRouter);
 
 
-app.listen(5001, () => {
+app.listen(process.env.PORT, () => {
   console.log("app started at 5001...")   
 });
